@@ -1,0 +1,24 @@
+/* Custom Utilities */
+        body.modal-open { overflow: hidden; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        /* Map Overlay Effect */
+        .map-overlay {
+            backdrop-filter: grayscale(100%) contrast(1.1);
+            background-color: rgba(15, 15, 15, 0.4);
+            -webkit-mask-image: radial-gradient(circle at center, transparent 150px, black 300px);
+            mask-image: radial-gradient(circle at center, transparent 150px, black 300px);
+        }
+
+        /* Booking Modal Specific Styles */
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        
+        input:focus, select:focus {
+            outline: none;
+            border-color: #D4AF37;
+            box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.2);
+        }
